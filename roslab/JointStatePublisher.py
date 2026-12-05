@@ -2,7 +2,7 @@
 
 import rclpy
 from rclpy.node import Node
-from sensor_msgs.msg import JointState
+from sensor_msgs.msg import JointState ## used msg type from https://github.com/ros2/common_interfaces , in it the sensor_msg 
 
 class JointStatePublisher(Node):
     def __init__(self):
